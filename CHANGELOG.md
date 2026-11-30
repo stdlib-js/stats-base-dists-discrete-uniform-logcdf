@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-10-31)
+## Unreleased (2026-11-30)
 
 <section class="commits">
 
@@ -12,6 +12,8 @@
 
 <details>
 
+-   [`38b5372`](https://github.com/stdlib-js/stdlib/commit/38b5372b39518dc17cbe5e5ddc65441f1433123f) - **refactor:** use `constants/float64/nan` in `stats/base/dists/discrete-uniform/logcdf` [(#16986)](https://github.com/stdlib-js/stdlib/pull/16986) _(by Razeen Shaheed)_
+-   [`7349dff`](https://github.com/stdlib-js/stdlib/commit/7349dffeddd90289879f06e70acc1be8544af75b) - **style:** add missing whitespace [(#16507)](https://github.com/stdlib-js/stdlib/pull/16507) _(by Philipp Burckhardt)_
 -   [`2861fe4`](https://github.com/stdlib-js/stdlib/commit/2861fe430548bb441cce624fcfe35a66059c5fba) - **chore:** clean-up [(#16062)](https://github.com/stdlib-js/stdlib/pull/16062) _(by Philipp Burckhardt)_
 -   [`0f2be6e`](https://github.com/stdlib-js/stdlib/commit/0f2be6ebba2a19e40c0358fbb2b26fe2de4b4d74) - **test:** migrate `stats/base/dists/discrete-uniform/logcdf` to ULP-based assertions [(#15415)](https://github.com/stdlib-js/stdlib/pull/15415) _(by Athan Reines)_
 -   [`fd2d15a`](https://github.com/stdlib-js/stdlib/commit/fd2d15ac502fd4ecbb5e5a92b88f223a035c6917) - **chore:** update keywords [(#13496)](https://github.com/stdlib-js/stdlib/pull/13496) _(by Philipp Burckhardt)_
@@ -29,10 +31,11 @@
 
 ### Contributors
 
-A total of 3 people contributed to this release. Thank you to the following contributors:
+A total of 4 people contributed to this release. Thank you to the following contributors:
 
 -   Athan Reines
 -   Philipp Burckhardt
+-   Razeen Shaheed
 -   Vishal Gaikwad
 
 </section>
